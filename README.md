@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Hi, I'm Muhammad Fareez Haikal
+# 👋 Hi, I'm Fareez
 
-### 💼 Business Analyst Intern | 🎓 Information Systems Engineering @ UiTM | 🏦 Maybank Group Scholar
+### 💼 Business Analyst Intern | 🎓 Information Systems Engineering @ UiTM 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-fareez.my-1B4332?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fareez.my)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fareezms)
@@ -15,14 +15,14 @@
 
 ## 🚀 About Me
 
-Final-year **Information Systems Engineering** scholar at **Universiti Teknologi MARA (UiTM)** and **Maybank Group Scholar**, currently interning as a **Business Analyst** at **Silentmode Sdn. Bhd.** on PETRONAS Dagangan's dealer systems. I pair **enterprise software delivery** and **practical AI workflows** with **bottom-up financial valuation** and **banking risk analytics**.
+Final-year **Information Systems Engineering** student at the **Universiti Teknologi MARA (UiTM)**, currently interning as a **Business Analyst** at **Silentmode Sdn. Bhd.** on PETRONAS Dagangan's dealer systems. I pair **enterprise software delivery** and **practical AI workflows** with **bottom-up financial valuation** and **banking risk analytics**.
 
 - 🎓 **Maybank Group Scholar** (Top ~1.5% — 1 of 63 selected out of ~4,000 applicants) & consecutive **Dean's List** (**CGPA 3.83 / 4.00**) at UiTM
 - 💼 **Business Analyst Intern** at **Silentmode Sdn. Bhd.** supporting PETRONAS Dagangan's dealer ecosystem
 - 🏆 **5 Industry Certifications** — IBM AI, IREB CPRE, Financial Edge, Bursa Malaysia & Agile Scrum
 - 📝 **First Author** in peer-reviewed journal *E-JITU* (Vol. 8, No. 1, 2025)
 - 🌱 Currently building **banking non-traded risk analytics** (Basel III LCR/NSFR, IRRBB) and **Claude Code AI workflows**
-- 🎯 Graduating **March 2027** — open to graduate opportunities in **corporate strategy, investment & commercial banking, and AI-enabled business transformation**
+- 🎯 Graduating **March 2027** — open to graduate opportunities in **corporate strategy, investment & commercial banking, AI Engineering and AI-enabled business transformation**
 
 ---
 
